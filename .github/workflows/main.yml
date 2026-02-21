@@ -1,0 +1,11 @@
+name: IITM Action Test
+
+on:
+  push:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 22f3000216@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
